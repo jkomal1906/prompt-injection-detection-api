@@ -18,7 +18,6 @@ The API combines rule-based detection with AI-powered analysis to identify suspi
 - Optional AI analysis
 - Request validation
 - Health check endpoint
-- Swagger API documentation
 - Unit tests using xUnit and Moq
 
 ## Technologies Used
