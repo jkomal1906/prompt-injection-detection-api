@@ -1,0 +1,6 @@
+@PromptInjectionDetection_HostAddress = http://localhost:5047
+
+GET {{PromptInjectionDetection_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/Docs/" />
+  <Folder Name="/Docs/Scrrenshorts/">
+    <File Path="C:/Users/Asus/Pictures/Screenshots/health-check.png" />
+    <File Path="C:/Users/Asus/Pictures/Screenshots/prompt-injection-detected.png" />
+    <File Path="C:/Users/Asus/Pictures/Screenshots/safe-prompt-response.png" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="PromptInjectionDetection.Application/PromptInjectionDetection.BLL.csproj" />
+  <Project Path="PromptInjectionDetection.Domain/PromptInjectionDetection.Common.csproj" />
+  <Project Path="PromptInjectionDetection.Infrastructure/PromptInjectionDetection.DAL.csproj" />
+  <Project Path="PromptInjectionDetection.Tests/PromptInjectionDetection.Tests.csproj" Id="d9bd9bec-df26-4604-935b-8d69a313d11d" />
+  <Project Path="PromptInjectionDetection/PromptInjectionDetection.API.csproj" />
+</Solution>
